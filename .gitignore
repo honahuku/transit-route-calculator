@@ -4,6 +4,7 @@
 # Binaries for programs and plugins
 *.exe
 *.exe~
+/trc
 *.dll
 *.so
 *.dylib
@@ -20,7 +21,8 @@ coverage.xml
 profile.cov
 
 # Dependency directories (remove the comment below to include it)
-# vendor/
+vendor/
+.gitmodules
 
 # Go workspace file
 go.work
