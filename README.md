@@ -1,6 +1,6 @@
-# transit-route-calculator
+# Transit Route Calculator
 
-都営交通のGTFSデータを使う経路検索ツール。現在はデータの取得に対応している。
+`trc` (Transit Route Calculator) は鉄道やバスの乗り換え検索を行うGo製CLIで、単一バイナリで動作する。現在は都営交通のGTFSデータの取得に対応している。
 
 ## データの取得
 
